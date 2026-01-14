@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# MediaPipe model (downloaded at runtime)
+*.task
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
